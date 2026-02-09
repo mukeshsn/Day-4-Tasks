@@ -1,0 +1,5 @@
+a=set(input().split())
+b=set(input().split())
+j=len(a&b)/len(a|b)
+print(j)
+print(j>=0.5)
